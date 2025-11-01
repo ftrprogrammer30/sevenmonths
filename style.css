@@ -1,0 +1,9 @@
+body {
+    background-image: url('esw.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.title {
+    color: white;
+}

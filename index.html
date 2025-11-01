@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <title>HOME</title>
+    <head>
+         <link rel="stylesheet" href="style.css">
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body {
+                height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .container {
+                display: flex;
+                flex-direction: column;
+                width: 300px;
+                padding: 15px;
+                border: 1px solid white;
+                border-radius: 5px;
+                background-color: darkred;
+            }
+            input{
+                margin: 5px 0px;
+                height: 35px;
+                padding: 7px;
+
+            }
+            button {
+                height: 35px;
+                width: 60px;
+                margin: 15px 0px;
+                background-color: pink;
+                border: none;
+                border-radius: 5px;
+                color: #333;
+
+            }
+            button:hover{
+                background-color: #333;
+                color: pink;
+
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+        <div id="login">
+            <form action="home.html" method="get">
+        <h1 class="title"> HELLO BABY, HAPPY MONTHSARY!! </h1>
+            <input type="password" id="password" placeholder="Enter our Anniversary date">
+            <button type="button" onclick="checkPassword()">Login</button>
+        </div>
+
+</html>
+    <script>
+
+
+        function checkPassword() {
+            const cpassword = "040125";
+            const password = document.getElementById('password').value;
+            if (password === cpassword) {
+                window.location.href = "home.html";
+
+            } else {
+               alert("IKAW AH NAKALIMUTAN MO NAAA 😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😭😤😤😤😤😤😤😤😤"); 
+            }
+
+        }
+        </script>
+    </body>
+  
+        
